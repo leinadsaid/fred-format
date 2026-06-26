@@ -1,5 +1,7 @@
 # FRED 🔪
 
+![CI](https://github.com/leinadsaid/fred-format/actions/workflows/ci.yml/badge.svg)
+
 > **F**reddy's **R**ecursive **E**ldritch **D**ata — the horror-movie counterpart to JSON.
 
 `JSON` is pronounced *"Jason"* — as in Jason Voorhees, the masked killer from *Friday the 13th*.
