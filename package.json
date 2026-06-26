@@ -1,0 +1,48 @@
+{
+  "name": "fred-format",
+  "version": "0.1.0",
+  "description": "FRED — Freddy's Recursive Eldritch Data. The horror-movie counterpart to JSON. (FRED vs JSON = Freddy vs Jason.)",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "fred": "./bin/fred.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "fred",
+    "json",
+    "joke",
+    "horror",
+    "freddy",
+    "krueger",
+    "jason",
+    "serialization",
+    "parser",
+    "data-format"
+  ],
+  "author": "Leinad IT <contato@leinadit.com> (https://leinadit.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "bin",
+    "SPEC.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/fred-format.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/fred-format/issues"
+  },
+  "homepage": "https://github.com/your-username/fred-format#readme"
+}
